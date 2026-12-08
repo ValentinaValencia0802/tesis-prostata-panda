@@ -1,0 +1,33 @@
+{
+  "upload_type": "software",
+  "title": "Detección de tejido con y sin cáncer en imágenes digitales de biopsias prostáticas con máquinas de aprendizaje profundo",
+  "description": "Código de un trabajo de grado de Ingeniería Electrónica de la Universidad del Valle para clasificar imágenes de portaobjetos completos de biopsias prostáticas de PANDA en benignas (ISUP 0) e ISUP 5. El cuaderno evalúa descriptores con LDA, SVM y XGBoost, así como redes ResNet-18 y EfficientNet-B0.",
+  "creators": [
+    {
+      "name": "Valencia Ramos, Dahian Valentina",
+      "affiliation": "Universidad del Valle"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Loaiza Correa, Humberto",
+      "affiliation": "Universidad del Valle",
+      "type": "Supervisor"
+    },
+    {
+      "name": "Nope Rodríguez, Sandra Esperanza",
+      "affiliation": "Universidad del Valle",
+      "type": "Supervisor"
+    }
+  ],
+  "license": "MIT",
+  "language": "spa",
+  "keywords": [
+    "histopatología",
+    "cáncer de próstata",
+    "WSI",
+    "PANDA",
+    "aprendizaje profundo",
+    "ISUP"
+  ]
+}

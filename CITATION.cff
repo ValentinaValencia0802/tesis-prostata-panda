@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+type: software
+title: "Detección de tejido con y sin cáncer en imágenes digitales de biopsias prostáticas con máquinas de aprendizaje profundo"
+message: "Si usa este software, cítelo con los metadatos de este archivo."
+authors:
+  - family-names: "Valencia Ramos"
+    given-names: "Dahian Valentina"
+    affiliation: "Universidad del Valle"
+license: MIT
+preferred-citation:
+  type: software
+  title: "Detección de tejido con y sin cáncer en imágenes digitales de biopsias prostáticas con máquinas de aprendizaje profundo"
+  authors:
+    - family-names: "Valencia Ramos"
+      given-names: "Dahian Valentina"
+      affiliation: "Universidad del Valle"
+  year: 2026
