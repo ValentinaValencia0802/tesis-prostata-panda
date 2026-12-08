@@ -32,4 +32,4 @@ También se importan pandas, OpenCV (`cv2`), tifffile, Matplotlib, SciPy, scikit
 
 El código se distribuye bajo [licencia MIT](LICENSE); los datos derivados de PANDA, bajo CC BY-NC-SA 4.0. Los metadatos de la cita están en [CITATION.cff](CITATION.cff).
 
-Valencia Ramos, D. V. (2026). *Detección de tejido con y sin cáncer en imágenes digitales de biopsias prostáticas con máquinas de aprendizaje profundo* [Software]. Universidad del Valle. DOI: 10.6084/m9.figshare.35258452
+Valencia Ramos, D. V. (2026). *Detección de tejido con y sin cáncer en imágenes digitales de biopsias prostáticas con máquinas de aprendizaje profundo* [Software]. Universidad del Valle. DOI: [10.6084/m9.figshare.35258452] (https://doi.org/10.6084/m9.figshare.35258452)
